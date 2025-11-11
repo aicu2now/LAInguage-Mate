@@ -1,0 +1,7 @@
+{
+  "name": "AI Language Tutor",
+  "description": "An all-in-one AI-powered application to assist with language learning. Features include a conversational tutor, creative studio for generating images and videos, pronunciation practice with real-time feedback, text analysis tools, and listening exercises.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
